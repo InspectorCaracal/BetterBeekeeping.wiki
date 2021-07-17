@@ -8,6 +8,8 @@ Each bottle of flavored honey can be used for all the same things as regular hon
 
 ### How To Get
 
+**Flavored Honey can ONLY come from Better Beekeeping crafted beehives. It will not work with Bee Nests or pre-existing vanilla beehives.**
+
 Each type of flower can make a particular flavor of honey. As long as your bees collect nectar from flowers that all make the same flavor while making your next batch of honey, you'll get flavored honey!
 
 Some examples:
