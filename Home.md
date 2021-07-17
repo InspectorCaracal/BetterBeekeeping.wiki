@@ -1,3 +1,3 @@
 Bees are great! But Minecraft beekeeping leaves a bit to be desired...
 
-**Better Beekeeping** adds some small enhancements to the vanilla beekeeping experience, with a focus on small farming rather than automation and industry. The mod adds five new crafted hives to cover the six primary woods, a Bee Smoker block that lets you avoid getting stung without the open flame, and several new flavors of honey!
+**Better Beekeeping** adds some small enhancements to the vanilla beekeeping experience, with a focus on small farming rather than automation and industry. The mod adds [[new beehives|Beehive Variants]] for all six overworld woods, a [[Bee Smoker]] block that lets you avoid getting stung without the open flame, and several new [[flavors of honey|Flavored Honey]]!
