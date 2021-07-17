@@ -30,11 +30,11 @@ Some examples:
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/bright_honey_bottle.png) *Bright Honey*
 * Made from Azure Bluet, Poppy or Sunflower nectar
-* Cures Slowness
+* Cures Blindness
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/lively_honey_bottle.png) *Lively Honey*
 * Made from Cornflower, Allium or Lilac nectar
-* Cures Slowness
+* Gives Regeneration
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/cool_honey_bottle.png) *Cool Honey*
 * Made from Blue Orchid, Dandelion or Peony nectar
