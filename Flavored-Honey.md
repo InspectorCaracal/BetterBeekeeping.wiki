@@ -33,7 +33,7 @@ Some examples:
 * Cures Blindness
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/lively_honey_bottle.png) *Lively Honey*
-* Made from Cornflower, Allium or Lilac nectar
+* Made from Oxeye Daisy or Lily of the Valley nectar
 * Gives Regeneration
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/cool_honey_bottle.png) *Cool Honey*
