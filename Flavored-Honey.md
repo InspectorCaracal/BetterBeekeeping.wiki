@@ -43,3 +43,7 @@ Some examples:
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/strange_honey_bottle.png) *Strange Honey*
 * Made from Wither Rose nectar
 * Cures Wither
+
+### Flavored flowers from mods
+
+Setting up your own custom flowers to make flavored honey is as simple as adding a tag! The tags are in the format `betterbeekeeping:spicy_flowers` and are block tags, e.g. `resources/data/betterbeekeeping/tags/blocks/spicy_flowers.json`
