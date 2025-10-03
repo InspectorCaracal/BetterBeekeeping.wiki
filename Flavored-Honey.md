@@ -21,7 +21,7 @@ Some examples:
 ### The Flavors
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/spicy_honey_bottle.png) *Spicy Honey*
-* Made from Cornflower, Allium or Lilac nectar
+* Made from Cornflower, Allium or Peony nectar
 * Cures Slowness
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/warm_honey_bottle.png) *Warm Honey*
@@ -37,7 +37,7 @@ Some examples:
 * Gives Regeneration
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/cool_honey_bottle.png) *Cool Honey*
-* Made from Blue Orchid, Dandelion or Peony nectar
+* Made from Blue Orchid, Dandelion or Lilac nectar
 * Cures Hunger
 
 ![](https://github.com/InspectorCaracal/BetterBeekeeping/blob/main/src/main/resources/assets/betterbeekeeping/textures/item/strange_honey_bottle.png) *Strange Honey*
